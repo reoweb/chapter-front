@@ -1,0 +1,30 @@
+{
+  "techStack": [
+    "JavaScript",
+    "React",
+    "Vite",
+    "Oxlint"
+  ],
+  "languages": [
+    "JavaScript",
+    "JSX"
+  ],
+  "packageManager": "npm",
+  "frameworks": [
+    "React"
+  ],
+  "entryPoints": [
+    "src/main.jsx"
+  ],
+  "scripts": {
+    "dev": "Starts the development server with HMR",
+    "build": "Builds the application for production",
+    "lint": "Runs Oxlint for static analysis",
+    "preview": "Previews the production build locally"
+  },
+  "structureNotes": "Standard Vite project layout with public assets and source files in src. The application entry is src/main.jsx which renders into the root index.html.",
+  "conventions": "Uses ES modules, functional components, and modern React features without TypeScript.",
+  "summary": "This is a minimal React + Vite project designed for rapid development with Hot Module Replacement. It utilizes Oxlint for code quality and targets modern JavaScript environments. The setup is optimized for quick prototyping and production builds using Vite's build system.",
+  "generatedAt": 1784108864605,
+  "model": "assistance-model"
+}

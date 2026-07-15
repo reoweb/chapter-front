@@ -2,9 +2,9 @@ import './App.css'
 
 function App() {
   return (
-    <>
-      <h1>hello chapter</h1>
-    </>
+    <div dir="rtl">
+      <h1>سلام فصل</h1>
+    </div>
   )
 }
 
