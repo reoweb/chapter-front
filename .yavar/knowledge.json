@@ -1,0 +1,29 @@
+{
+  "techStack": [
+    "React",
+    "Vite",
+    "JavaScript",
+    "Oxlint"
+  ],
+  "languages": [
+    "JavaScript"
+  ],
+  "packageManager": "npm",
+  "frameworks": [
+    "React"
+  ],
+  "entryPoints": [
+    "src/main.jsx"
+  ],
+  "scripts": {
+    "dev": "Start development server with HMR",
+    "build": "Create production build",
+    "lint": "Run Oxlint static analysis",
+    "preview": "Preview production build locally"
+  },
+  "structureNotes": "Minimal Vite React template structure with src containing main entry and App components, public folder for static assets, and config files at root.",
+  "conventions": "Uses ES modules (type: module), JSX syntax, and Oxlint for code quality without TypeScript.",
+  "summary": "This project is a minimal React application scaffolding initialized with Vite for fast development and building. It leverages the modern @vitejs/plugin-react for JSX transformation and uses Oxlint for static analysis. The setup is designed for JavaScript projects and includes hot module replacement (HMR) out of the box.",
+  "generatedAt": 1784119855018,
+  "model": "assistance-model"
+}
