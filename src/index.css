@@ -95,6 +95,42 @@ p {
   margin: 0;
 }
 
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.header-nav a:hover {
+  color: var(--accent);
+}
+
+.feature-box {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+
 code,
 .counter {
   font-family: var(--mono);

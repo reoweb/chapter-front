@@ -1,15 +1,15 @@
 # Project Knowledge
 
-_Generated 2026-07-15T12:50:55.018Z by assistance-model_
+_Generated 2026-07-17T16:04:42.781Z by assistance-model_
 
 ## Summary
-This project is a minimal React application scaffolding initialized with Vite for fast development and building. It leverages the modern @vitejs/plugin-react for JSX transformation and uses Oxlint for static analysis. The setup is designed for JavaScript projects and includes hot module replacement (HMR) out of the box.
+این پروژه یک قالب مینیمال برای توسعه اپلیکیشن‌های وب با React و Vite است. از React نسخه ۱۹ استفاده شده و برای بیلد و توسعه از پلاگین‌های رسمی Vite بهره می‌برد. ابزار Oxlint برای بررسی کد و حفظ کیفیت آن در پروژه فعال است.
 
 ## Tech stack
 - React
 - Vite
-- JavaScript
 - Oxlint
+- ES Modules
 
 ## Languages
 - JavaScript
@@ -24,13 +24,13 @@ npm
 - src/main.jsx
 
 ## Scripts
-- `dev` — Start development server with HMR
-- `build` — Create production build
-- `lint` — Run Oxlint static analysis
-- `preview` — Preview production build locally
+- `dev` — شروع سرور توسعه با Vite و HMR
+- `build` — ساخت نسخه تولید با Vite
+- `lint` — بررسی خطاها با Oxlint
+- `preview` — پیش‌نمایش نسخه بیلد شده
 
 ## Structure
-Minimal Vite React template structure with src containing main entry and App components, public folder for static assets, and config files at root.
+این پروژه یک ساختار مینیمال Vite با React دارد. فایل‌های اصلی در پوشه src قرار دارند و شامل App.jsx و main.jsx هستند. فایل‌های پیکربندی مانند package.json و vite.config.js در ریشه پروژه قرار گرفته‌اند.
 
 ## Conventions
-Uses ES modules (type: module), JSX syntax, and Oxlint for code quality without TypeScript.
+از JSX برای نوشتن کامپوننت‌ها استفاده می‌شود و پروژه به صورت پیش‌فرض از ماژول‌های ES (type: module) پشتیبانی می‌کند. لاینتینگ با ابزار Oxlint انجام می‌شود.
