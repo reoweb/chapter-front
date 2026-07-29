@@ -1,37 +1,38 @@
 # Project Knowledge
 
-_Generated 2026-07-15T09:47:44.605Z by assistance-model_
+_Generated 2026-07-27T06:25:58.595Z by opencode_
 
 ## Summary
-This is a minimal React + Vite project designed for rapid development with Hot Module Replacement. It utilizes Oxlint for code quality and targets modern JavaScript environments. The setup is optimized for quick prototyping and production builds using Vite's build system.
+A minimal React frontend app scaffolded with Vite, named 'chapter-front'. It implements a theme toggle system (light/dark) using React Context and serves as a clean starting point with Oxlint configured for linting.
 
 ## Tech stack
-- JavaScript
 - React
 - Vite
-- Oxlint
+- JavaScript
 
 ## Languages
 - JavaScript
-- JSX
+- CSS
 
 ## Package manager
 npm
 
 ## Frameworks & libraries
 - React
+- Vite
 
 ## Entry points
+- index.html
 - src/main.jsx
 
 ## Scripts
-- `dev` — Starts the development server with HMR
-- `build` — Builds the application for production
-- `lint` — Runs Oxlint for static analysis
-- `preview` — Previews the production build locally
+- `dev` — vite dev server with HMR
+- `build` — production build via vite
+- `lint` — run oxlint linter
+- `preview` — preview production build locally
 
 ## Structure
-Standard Vite project layout with public assets and source files in src. The application entry is src/main.jsx which renders into the root index.html.
+src/ holds all source code: components/ (React components like ThemeToggle), context/ (theme provider, context definition, and hook), assets/ (static assets like vite.svg), plus App.jsx and main.jsx entry.
 
 ## Conventions
-Uses ES modules, functional components, and modern React features without TypeScript.
+Uses .jsx extension for React files, React Context API for global state (theme), CSS files alongside components, ES modules throughout.

@@ -1,30 +1,31 @@
 {
   "techStack": [
-    "JavaScript",
     "React",
     "Vite",
-    "Oxlint"
+    "JavaScript"
   ],
   "languages": [
     "JavaScript",
-    "JSX"
+    "CSS"
   ],
   "packageManager": "npm",
   "frameworks": [
-    "React"
+    "React",
+    "Vite"
   ],
   "entryPoints": [
+    "index.html",
     "src/main.jsx"
   ],
   "scripts": {
-    "dev": "Starts the development server with HMR",
-    "build": "Builds the application for production",
-    "lint": "Runs Oxlint for static analysis",
-    "preview": "Previews the production build locally"
+    "dev": "vite dev server with HMR",
+    "build": "production build via vite",
+    "lint": "run oxlint linter",
+    "preview": "preview production build locally"
   },
-  "structureNotes": "Standard Vite project layout with public assets and source files in src. The application entry is src/main.jsx which renders into the root index.html.",
-  "conventions": "Uses ES modules, functional components, and modern React features without TypeScript.",
-  "summary": "This is a minimal React + Vite project designed for rapid development with Hot Module Replacement. It utilizes Oxlint for code quality and targets modern JavaScript environments. The setup is optimized for quick prototyping and production builds using Vite's build system.",
-  "generatedAt": 1784108864605,
-  "model": "assistance-model"
+  "structureNotes": "src/ holds all source code: components/ (React components like ThemeToggle), context/ (theme provider, context definition, and hook), assets/ (static assets like vite.svg), plus App.jsx and main.jsx entry.",
+  "conventions": "Uses .jsx extension for React files, React Context API for global state (theme), CSS files alongside components, ES modules throughout.",
+  "summary": "A minimal React frontend app scaffolded with Vite, named 'chapter-front'. It implements a theme toggle system (light/dark) using React Context and serves as a clean starting point with Oxlint configured for linting.",
+  "generatedAt": 1785133558595,
+  "model": "opencode"
 }
